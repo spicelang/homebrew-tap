@@ -4,16 +4,16 @@ cask "spice" do
 
   on_macos do
     depends_on arch: :arm64
-    sha256 "4fdf8c7513e73013d878d4d3e8ad9c3e9d655bcda70a90fbf0aabd03cf182fcb"
+    sha256 "06deff98b6df3b7391aa817c00a50e4ffa4dd8d99c5269c01b296d5be6ad77fd"
     url "https://github.com/spicelang/spice/releases/download/#{version}/spice_darwin_arm64.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "313c0c4299a87381e5b5d9293938e04716536c756d3810c420087d4d9a03265a"
+      sha256 "35d841dfe40659e8e0c92915a8e1f0542d828789e0c1e0ffe3440c8f08e58288"
       url "https://github.com/spicelang/spice/releases/download/#{version}/spice_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d124f9fd89496f5635d4d1994b9c4ce9d211212cab74db7cb95961f56c4bfeaa"
+      sha256 "d9271ec1cab789f5e82c3fc562e39fa02f6cb0e5456003e3e6c4a979a2d35f5b"
       url "https://github.com/spicelang/spice/releases/download/#{version}/spice_linux_amd64.tar.gz"
     end
   end
